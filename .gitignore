@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# Generated TLS material (self-signed dev certs, keystores, truststores)
+certs/
+*.p12
+*.jks
+
+# Local environment overrides
+.env
+
+# OS / editor noise
+.DS_Store
+*.iml
+.idea/
